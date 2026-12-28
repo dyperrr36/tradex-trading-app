@@ -1,0 +1,8 @@
+{
+  "short_name": "TradeX",
+  "name": "TradeX Trading Demo",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#387ed1",
+  "background_color": "#ffffff"
+}
