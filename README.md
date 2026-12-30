@@ -26,6 +26,8 @@ dashboard/  Portfolio dashboard React app
 frontend/   Public landing site React app
 ```
 
+See [dashboard/README.md](dashboard/README.md) for dashboard-specific setup, configuration, routes, and API details.
+
 ## Requirements
 
 - Node.js and npm
